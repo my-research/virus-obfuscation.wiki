@@ -1,3 +1,8 @@
+## git 설정법
+
+- 디렉토리 생성 후 `git init`
+- github와 연동 `git remote add origin [github url]`
+
 ## 파일 추가
 
 - 로컬 PC 에서 커밋
