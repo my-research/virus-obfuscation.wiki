@@ -5,3 +5,5 @@
   - `git commit -m "커밋명"` : 커밋
 - 로컬 PC 에서 github 으로 올릴 때
   - `git push origin master`
+- github 에서 로컬 PC 로 받을 때
+  - `git pull origin master`
