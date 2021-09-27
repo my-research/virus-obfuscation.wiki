@@ -1,1 +1,7 @@
-Welcome to the virus-obfuscation wiki!
+## 파일 추가
+
+- 로컬 PC 에서 커밋
+  - `git add -A` : staging 
+  - `git commit -m "커밋명"` : 커밋
+- 로컬 PC 에서 github 으로 올릴 때
+  - `git push origin master`
